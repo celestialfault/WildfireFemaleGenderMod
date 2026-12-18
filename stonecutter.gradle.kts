@@ -7,7 +7,7 @@ import dev.kikugie.stonecutter.data.tree.ProjectNode
 plugins {
     id("dev.kikugie.stonecutter")
     id("net.neoforged.moddev") version "2.0.147" apply false
-    id("net.fabricmc.fabric-loom") version "1.19-SNAPSHOT" apply false
+    id("net.fabricmc.fabric-loom") version "1.20-SNAPSHOT" apply false
     id("idea")
 }
 
@@ -22,11 +22,11 @@ idea {
 stonecutter active "26.4"
 
 tasks.named<Wrapper>("wrapper") {
-    gradleVersion = "9.8.2"
+    gradleVersion = "9.9.4"
     // https://gradle.org/release-checksums/
     // Note that we use the -all distribution to make it easier to modify build scripts by being able
     // to view Javadocs
-    distributionSha256Sum = "a1bb7e9651ef09e4cd9a62d471564e0ee23b5757e5f21fd7358d7cfc21018fdf"
+    distributionSha256Sum = "69da9326e9172e435e986b750a438985ebd0b5ba2b908150f4e04b3be18f15d1"
     distributionType = Wrapper.DistributionType.ALL
 }
 
